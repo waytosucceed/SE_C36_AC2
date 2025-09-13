@@ -1,0 +1,167 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Dilate the given shape with a scale factor of 2.<br><img width='45%' src='./assests/images/1.png'>",
+    "options": [
+      "./assests/optionImg/1.png",
+      "./assests/optionImg/2.png",
+      "./assests/optionImg/3.png",
+      "./assests/optionImg/4.png"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Write the three transformations shown in the given figure.<br><img width='45%' src='./assests/images/2.png'>",
+    "options": [
+      "Translation, then reflection, then rotation",
+      "Rotation, then reflection, then rotation",
+      "Dilation, then reflection, then rotation",
+      "Translation, then rotation, then reflection"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "The given triangle is rotated 90° clockwise about point O and then translated 2 units up.<br><img width='45%' src='./assests/images/3.png'> <br>Which of the following is the image of the triangle after these transformations?",
+    "options": [
+      "./assests/optionImg/85.png",
+      "./assests/optionImg/86.png",
+      "./assests/optionImg/87.png",
+      "./assests/optionImg/88.png"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "If a figure is rotated 79 degrees anticlockwise about the origin, which of the following transformations will return the figure to the original position?",
+    "options": [
+      "Rotation of 179 degrees clockwise about the origin",
+      "Rotation of 179 degrees anticlockwise about the origin",
+      "Rotation of 79 degrees clockwise about the origin",
+      "Rotation of 79 degrees anticlockwise about the origin"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "The given rectangle is rotated 180° clockwise about the origin O(0,0). What are the coordinates of the vertex Q after the transformation?<br><img width='45%' src='./assests/images/4.png'>",
+    "options": [
+      "(-3,2)",
+      "(3,-2)",
+      "(-3,-2)",
+      "(3,2)"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "A square in the first quadrant is first rotated 180° clockwise, then reflected over the x-axis, and then reflected over the y axis. What will be the final position of the square?",
+    "options": [
+      "In 4th Quadrant",
+      "In 3rd Quadrant",
+      "In 2nd Quadrant",
+      "Original position"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q7",
+    "question": "In the given plane, the red shape is a dilation of the blue shape. What type of dilation is it?<br><img width='50%' src='./assests/images/5.png'>",
+    "options": [
+      "Reduction",
+      "Enlargement",
+      "Cannot be determined",
+      "None of these"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Choose the correct statement about the given two shapes.<br><img width='50%' src='./assests/images/6.png'>",
+    "options": [
+      "The orange shape is a dilation of the purple shape",
+      "The orange shape is a reduction of the purple shape",
+      "The purple shape is an enlargement of the orange shape",
+      "None of these"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Rotate the point (-3,-9) 180 degrees anticlockwise around the origin (0,0).",
+    "options": [
+      "(3,-9)",
+      "(3,9)",
+      "(-3,9)",
+      "(-3,-9)"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Write the coordinates of point A after a rotation of 90 degrees counterclockwise.<br><img width='50%' src='./assests/images/7.png'>",
+    "options": [
+      "(1,4)",
+      "(2,4)",
+      "(-1,-4)",
+      "(-1,4)"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which of the following transformations is y=-x, for the given figure?<br><img width='45%' src='./assests/images/8.png'>",
+    "options": [
+      "./assests/optionImg/5.png",
+      "./assests/optionImg/6.png",
+      "./assests/optionImg/7.png",
+      "./assests/optionImg/8.png"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Rotate the shaded shape 180 degrees clockwise about (0,0) and find the coordinates of the indicated point after the rotation.<br><img width='45%' src='./assests/images/9.png'>",
+    "options": [
+      "(1,0)",
+      "(1,-1)",
+      "(0,-1)",
+      "(-1,1)"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Dilate the given figure by the scale factor of ½.<br><img width='45%' src='./assests/images/10.png'>",
+    "options": [
+      "./assests/optionImg/9.png",
+      "./assests/optionImg/10.png",
+      "./assests/optionImg/11.png",
+      "./assests/optionImg/12.png"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Rotate the point P about the origin.<br><img width='50%' src='./assests/images/11.png'>",
+    "options": [
+      "./assests/optionImg/13.png",
+      "./assests/optionImg/14.png",
+      "./assests/optionImg/15.png",
+      "./assests/optionImg/16.png"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Rotate the figure through 90 degrees clockwise.<br><img width='60%' src='./assests/images/12.png'>",
+    "options": [
+      "./assests/optionImg/17.png",
+      "./assests/optionImg/18.png",
+      "./assests/optionImg/19.png",
+      "./assests/optionImg/20.png"
+    ],
+    "correct": 1
+  }
+]
